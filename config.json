@@ -1,0 +1,57 @@
+{
+  "hue_bridge_ip": "192.168.178.189",
+  "hue_light_name": null,
+  "rodecaster_vendor_id": "0x19f7",
+  "rodecaster_product_id": "0x0011",
+  "update_interval_ms": 50,
+  "brightness_threshold": 2,
+  "hue_threshold": 500,
+  "transition_time": 1,
+  "slider_2_enabled": true,
+  "slider_3_enabled": true,
+  "slider_4_enabled": false,
+  "theme": "dark",
+  "window_geometry": "900x800+52+52",
+  "use_midi": true,
+  "midi_cc_line_2": [
+    2,
+    15
+  ],
+  "midi_cc_line_3": [
+    3,
+    15
+  ],
+  "midi_cc_line_4": [
+    4,
+    15
+  ],
+  "calibration": {
+    "line_2": {
+      "min": 0,
+      "max": 126,
+      "cc": [
+        2,
+        15
+      ]
+    },
+    "line_3": {
+      "min": 0,
+      "max": 126,
+      "cc": [
+        3,
+        15
+      ]
+    },
+    "line_4": {
+      "min": 6,
+      "max": 126,
+      "cc": [
+        4,
+        15
+      ]
+    }
+  },
+  "hue_username": "O7xmVsY1NgKV1MlP3cBkzNJvzfdBBFISnTx4thUA",
+  "entertainment_area_id": "202",
+  "audio_device_index": 9
+}
